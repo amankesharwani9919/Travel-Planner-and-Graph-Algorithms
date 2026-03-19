@@ -1,0 +1,12 @@
+
+Delhi Mumbai 1400
+Delhi Agra 220
+Agra Bhopal 500
+Mumbai Bhopal 800
+Bhopal Chennai 1200
+Chennai Bangalore 350
+Bangalore Hyderabad 570
+Delhi Jaipur 270
+Jaipur Udaipur 400
+Udaipur Ahmedabad 260
+Ahmedabad Mumbai 530
